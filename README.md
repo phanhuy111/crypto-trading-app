@@ -1,3 +1,14 @@
+# Crypto Trading App
+
+Mobile trading screen built with React Native and Expo: price chart, order book, trade list and currency selector. It runs on generated mock data, not a live exchange.
+
+**Stack:** React Native, Expo, TypeScript, Zustand, TanStack Query, D3, react-native-svg
+
+```bash
+npm install
+npx expo start
+```
+
 ## 🎨 Design System
 
 ### Color Scheme
